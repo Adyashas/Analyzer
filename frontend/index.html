@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11yScan Enterprise | Complete Web Accessibility Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https:'//fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="ambient-canvas">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-mark">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 16a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm0-4a1 1 0 0 1-1-1V8a1 1 0 0 1 2 0v5a1 1 0 0 1-1 1z"/></svg>
+                </div>
+                <span>A11yScan</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#compliance" class="nav-link">Compliance</a>
+                <div class="nav-buttons">
+                    <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark Mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    
+                    <a href="login.html" class="btn btn-ghost">Log In</a>
+                    <a href="register.html" class="btn btn-accent">Get Demo</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-text-wrapper">
+                    <div class="pill-badge reveal-on-scroll">
+                        <span class="pulsing-dot"></span> New: WCAG 2.2 Auto-Fix
+                    </div>
+                    <h1 class="hero-title reveal-on-scroll delay-1">
+                        Make the Web Usable <br>
+                        <span class="text-gradient">For Everyone.</span>
+                    </h1>
+                    <p class="hero-subtitle reveal-on-scroll delay-2">
+                        The only automated engine that audits for Motor, Visual, Auditory, and Cognitive accessibility in one continuous workflow.
+                    </p>
+                    
+                    <div class="trust-strip reveal-on-scroll delay-2">
+                        <span>Trusted by inclusive teams at:</span>
+                        <div class="logo-row">
+                            <span class="company-logo">Lumina</span>
+                            <span class="company-logo">Vortex</span>
+                            <span class="company-logo">ApexBank</span>
+                            <span class="company-logo">CloudScale</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilt-perspective reveal-on-scroll delay-3">
+                    <div class="scanner-card" id="tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="card-header-bar">
+                            <div class="dot-group">
+                                <span class="dot-ui red"></span>
+                                <span class="dot-ui yellow"></span>
+                                <span class="dot-ui green"></span>
+                            </div>
+                            <div class="address-bar">A11yScan DeepScan™ Engine v4.0</div>
+                        </div>
+                        
+                        <form id="scan-form">
+                            <div class="input-container">
+                                <input type="url" id="url-input" placeholder="https://www.yourcompany.com" autocomplete="off" required>
+                                <button type="submit" id="scan-btn" class="btn-scan">
+                                    <span>Run Full Audit</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                                </button>
+                            </div>
+                        </form>
+
+                        <div class="scan-overlay" id="scan-overlay">
+                            <div class="loader-circle"></div>
+                            <div class="scan-status-wrapper">
+                                <div class="scan-status" id="scan-status">Initializing Virtual Environment...</div>
+                                <div class="tech-specs" id="tech-specs">Core v4.2 | Emulating Assistive Tech</div>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" id="progress-bar"></div>
+                            </div>
+                        </div>
+
+                        <div id="results-panel" class="results-panel">
+                            <div class="report-header">
+                                <div class="score-container">
+                                    <svg viewBox="0 0 100 100" class="circular-chart">
+                                        <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                        <path class="circle" id="score-circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                        <text x="18" y="20.35" class="percentage" id="score-text">0</text>
+                                    </svg>
+                                </div>
+                                <div class="report-meta">
+                                    <h3>Needs Improvement</h3>
+                                    <p class="status-badge warning">14 Violations Found</p>
+                                    <p style="margin-top: 5px; font-size: 0.8rem;">WCAG 2.1 AA Checklist</p>
+                                </div>
+                                <button class="btn-download">Get Fixes</button>
+                            </div>
+                            <div class="issues-dashboard">
+                                <div class="issue-row critical">
+                                    <div class="issue-icon">⌨️</div>
+                                    <div class="issue-content">
+                                        <strong>Keyboard Trap Detected</strong>
+                                        <span>Motor Disability Risk (SC 2.1.2)</span>
+                                    </div>
+                                    <span class="count-badge red">Critical</span>
+                                </div>
+                                <div class="issue-row warning">
+                                    <div class="issue-icon">👁️</div>
+                                    <div class="issue-content">
+                                        <strong>Low Contrast (1.8:1)</strong>
+                                        <span>Visual Impairment Risk (SC 1.4.3)</span>
+                                    </div>
+                                    <span class="count-badge yellow">Serious</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tech-features-section" id="features">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Technical Capabilities</h2>
+                    <p>Our DeepScan™ engine validates over 50 data points in a single pass, ensuring robust compliance.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <div class="tech-card reveal-on-scroll">
+                        <div class="tech-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+                        </div>
+                        <h3>WCAG Compliance</h3>
+                        <p>Automated auditing against WCAG 2.0, 2.1, and 2.2 standards (Levels A, AA, AAA) and Section 508.</p>
+                    </div>
+
+                    <div class="tech-card reveal-on-scroll delay-1">
+                        <div class="tech-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 1 0 10 10H12V2z"></path></svg>
+                        </div>
+                        <h3>Color Contrast</h3>
+                        <p>Pixel-accurate analysis of text-to-background ratios. Detects failures for normal (4.5:1) and large text (3:1).</p>
+                    </div>
+
+                    <div class="tech-card reveal-on-scroll delay-2">
+                        <div class="tech-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        </div>
+                        <h3>Screen Reader Support</h3>
+                        <p>Validates ARIA roles, landmarks, and alt text to ensure compatibility with NVDA, JAWS, and VoiceOver.</p>
+                    </div>
+
+                    <div class="tech-card reveal-on-scroll">
+                        <div class="tech-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><path d="M6 8h.001M10 8h.001M14 8h.001M18 8h.001M6 12h.001M10 12h.001M14 12h.001M18 12h.001M6 16h.001M10 16h5M18 16h.001"></path></svg>
+                        </div>
+                        <h3>Keyboard Navigation</h3>
+                        <p>Identifies keyboard traps, missing focus indicators, and logical tab orders for motor-impaired users.</p>
+                    </div>
+
+                    <div class="tech-card reveal-on-scroll delay-1">
+                        <div class="tech-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M16 13H8"></path><path d="M16 17H8"></path><path d="M10 9H8"></path></svg>
+                        </div>
+                        <h3>Form Validation</h3>
+                        <p>Checks that every input field has a programmatic label, error identification, and autocomplete attributes.</p>
+                    </div>
+
+                    <div class="tech-card reveal-on-scroll delay-2">
+                        <div class="tech-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4v16"></path><path d="M18 4v16"></path><path d="M6 12h12"></path></svg>
+                        </div>
+                        <h3>Heading Structure</h3>
+                        <p>Visualizes H1-H6 hierarchy to prevent skipped levels and ensure a logical document outline.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="coverage-section" id="solutions">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Coverage for Every Ability</h2>
+                    <p>True accessibility goes beyond code compliance. We test user experience across four critical vectors.</p>
+                </div>
+
+                <div class="coverage-grid">
+                    <div class="coverage-card reveal-on-scroll">
+                        <div class="icon-circle blue">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </div>
+                        <h3>Visual Impairments</h3>
+                        <ul>
+                            <li><strong>Color Blindness:</strong> Simulates Protanopia, Deuteranopia, and Tritanopia to ensure information isn't color-dependent.</li>
+                            <li><strong>Screen Readers:</strong> Verifies ARIA labels and semantic HTML for NVDA, JAWS, and VoiceOver users.</li>
+                            <li><strong>Low Vision:</strong> Checks zoom scaling up to 200% without breaking layout.</li>
+                        </ul>
+                    </div>
+
+                    <div class="coverage-card reveal-on-scroll delay-1">
+                        <div class="icon-circle purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <h3>Motor Disabilities</h3>
+                        <ul>
+                            <li><strong>Keyboard Navigation:</strong> Ensures all interactive elements are reachable via Tab key.</li>
+                            <li><strong>Focus Indicators:</strong> Validates that focus states are visible and distinct.</li>
+                            <li><strong>Click Targets:</strong> Checks for touch targets smaller than 44x44px.</li>
+                        </ul>
+                    </div>
+
+                    <div class="coverage-card reveal-on-scroll delay-2">
+                        <div class="icon-circle green">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-6M10 2h4M12 2v10"></path></svg>
+                        </div>
+                        <h3>Hearing Issues</h3>
+                        <ul>
+                            <li><strong>Captions Check:</strong> Scans HTML5 video tags for track elements with captions.</li>
+                            <li><strong>Audio Controls:</strong> Ensures auto-playing audio can be paused or muted.</li>
+                            <li><strong>Transcripts:</strong> Flags audio-only content missing associated text alternatives.</li>
+                        </ul>
+                    </div>
+
+                    <div class="coverage-card reveal-on-scroll delay-3">
+                        <div class="icon-circle yellow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 16a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm0-4a1 1 0 0 1-1-1V8a1 1 0 0 1 2 0v5a1 1 0 0 1-1 1z"/></svg>
+                        </div>
+                        <h3>Cognitive Difficulties</h3>
+                        <ul>
+                            <li><strong>Motion Reduction:</strong> Checks respect for 'prefers-reduced-motion' media queries.</li>
+                            <li><strong>Readability:</strong> Analyzes sentence complexity and consistent navigation structure.</li>
+                            <li><strong>Time Limits:</strong> Flags sessions or sliders that expire without user control.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="compliance-section" id="compliance">
+            <div class="container">
+                <div class="compliance-wrapper">
+                    <div class="compliance-text">
+                        <h2>Global Compliance Standards</h2>
+                        <p>Stay protected against lawsuits and ensure regulatory adherence across jurisdictions.</p>
+                        <div class="badge-row">
+                            <span class="cert-badge">WCAG 2.1 / 2.2</span>
+                            <span class="cert-badge">ADA Title III</span>
+                            <span class="cert-badge">Section 508</span>
+                            <span class="cert-badge">EN 301 549</span>
+                        </div>
+                    </div>
+                    <div class="compliance-visual">
+                        <div class="shield-graphic">
+                            <svg width="120" height="140" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="M9 12l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section" id="resources">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Does this check for screen reader compatibility?
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. We render your page and inspect the Accessibility Tree (AX Tree) to ensure headings, landmarks, and ARIA labels are correctly exposed to screen readers like NVDA and VoiceOver.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Can I scan pages behind a login?
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. Our browser extension or CI/CD integration allows you to scan authenticated pages, local environments (localhost), and staging servers securely.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What frameworks do you support?
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We support all modern web frameworks including React, Angular, Vue, Svelte, and Next.js. We analyze the rendered DOM, so the underlying framework doesn't limit the audit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">A11yScan Enterprise</div>
+                <p>&copy; 2026 A11yScan Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
